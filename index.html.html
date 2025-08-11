@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halissa Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Halissa Store</h1>
+        <nav>
+            <a href="halissa-store.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Welcome to Halissa Store</h2>
+            <p>Your go-to place for stylish products and amazing deals!</p>
+        </section>
+    </main>
+<!-- Hero Banner -->
+<section class="hero">
+    <h2>Discover Amazing Deals</h2>
+    <p>Shop the latest trends with Halissa Store.</p>
+    <a href="contact.html" class="btn">Shop Now</a>
+</section>
+<section class="testimonials">
+    <h2>What our customers say</h2>
+    <blockquote>
+        "Halissa store has the best products! I love my new handbag and the service was excellent!" - Sarah K.
+    </blockquote>
+</section>
+<section class="amazon-picks">
+    <h2>Shop Our Amazon Picks</h2>
+    <div class="product-grid">
+        
+        <div class="product-card">
+            <img src="image-link-here" alt="Luxury Handbag">
+            <h3>Luxury Handbag</h3>
+            <p>Elegant and perfect for any occasion.</p>
+            <a href="amazon-link-here" target="_blank" class="buy-btn">Buy on Amazon</a>
+        </div>
+
+        <div class="product-card">
+            <img src="image-link-here" alt="Wireless Earbuds">
+            <h3>Wireless Earbuds</h3>
+            <p>Crystal-clear sound and long battery life.</p>
+            <a href="amazon-link-here" target="_blank" class="buy-btn">Buy on Amazon</a>
+        </div>
+
+        <div class="product-card">
+            <img src="image-link-here" alt="Beauty Kit">
+            <h3>Beauty Kit</h3>
+            <p>Everything you need for a flawless look.</p>
+            <a href="amazon-link-here" target="_blank" class="buy-btn">Buy on Amazon</a>
+        </div>
+
+    </div>
+</section>
+    <footer>
+        <p>© 2025 Halissa Store. All rights reserved.</p>
+    </footer>
+<script>
+    // Example: Change testimonial text automatically
+    const testimonials = [
+        '"Halissa store has the best products! I love my new handbag and the service was excellent!" - Sarah K.',
+        '"Fast delivery and great quality! I’ll definitely order again." - James L.',
+        '"Amazing customer service and beautiful products!" - Amina M.'
+    ];
+
+    let index = 0;
+    const testimonialElement = document.querySelector('.testimonials blockquote');
+
+    setInterval(() => {
+        index = (index + 1) % testimonials.length;
+        testimonialElement.textContent = testimonials[index];
+    }, 3000); // changes every 3 seconds
+</script>
+</body>
+</html>
